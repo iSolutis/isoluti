@@ -1,0 +1,94 @@
+/* Strategic home: existing AIME palette, typography and controls. */
+.home-estrategica .hero-texto {max-width: 980px;}
+.home-estrategica .hero h1 {max-width: 950px; font-size: clamp(2.25rem,4.7vw,4rem); line-height: 1.12;}
+.home-estrategica .hero .lede {max-width: 780px;}
+.home-estrategica .hero-actions {flex-wrap: wrap;}
+.estrategia-link {text-underline-offset: 5px;}
+.estrategia-perguntas,.estrategia-etapas,.estrategia-solucoes {display:grid; gap:24px; margin-top:32px;}
+.estrategia-perguntas {grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;}
+.estrategia-perguntas li,.estrategia-etapas li,.estrategia-solucoes article {padding:28px;border:1px solid var(--linha);border-radius:var(--radius-card);background:var(--branco);}
+.estrategia-perguntas li {font-size:1.15rem;font-weight:600;}
+.estrategia-etapas,.estrategia-solucoes {grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0;}
+.estrategia-etapas h3,.estrategia-solucoes h3 {font-size:1.5rem;line-height:1.3;margin-bottom:16px;}
+.estrategia-etapas p,.estrategia-solucoes p {font-size:1rem;line-height:1.7;}
+.estrategia-solucoes a {display:block;margin-top:20px;font-weight:600;text-underline-offset:4px;}
+.estrategia-nota {margin-top:32px;}
+.home-estrategica #equipe .intro {margin-bottom:32px;max-width:850px;}
+.home-estrategica .menu-contato {display:none;}
+.home-estrategica :focus-visible {outline:3px solid var(--champagne);outline-offset:5px;}
+@media(max-width:1079px){.home-estrategica .menu-contato {display:block;}.home-estrategica header nav > .btn {display:none;}}
+@media(max-width:640px){.estrategia-perguntas,.estrategia-etapas,.estrategia-solucoes{grid-template-columns:1fr;gap:16px;}.home-estrategica .hero-actions{display:flex;flex-direction:column;align-items:stretch;}.home-estrategica .hero-actions a{text-align:center;white-space:normal;}.estrategia-perguntas li,.estrategia-etapas li,.estrategia-solucoes article{padding:24px;}}
+.home-estrategica .hero .estrategia-link {color:var(--off);}
+.home-estrategica .hero .estrategia-link:hover {color:var(--champagne);}
+.home-estrategica .btn::after {content:none;}
+
+/* Visão rápida das frentes e do percurso de atuação. */
+.aime-visao .cabeca {max-width:850px;margin-bottom:32px;}
+.aime-visao .cabeca .intro {margin-top:20px;}
+.aime-frentes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start;}
+.aime-frente {padding:26px 22px;border:1px solid var(--linha);border-radius:var(--radius-card);background:var(--branco);}
+.aime-icone {display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:#eef2f4;color:var(--petroleo);margin-bottom:24px;}
+.aime-icone svg {width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.aime-frente .aime-area {font-size:.875rem;letter-spacing:.08em;text-transform:uppercase;color:#526574;font-weight:600;margin-bottom:10px;}
+.aime-frente h3 {font-size:1.4rem;line-height:1.3;min-height:3.9em;margin:0 0 14px;}
+.aime-resumo {font-size:1rem;line-height:1.6;min-height:4.8em;}
+.aime-frente details {border-top:1px solid var(--linha);margin-top:24px;padding-top:16px;}
+.aime-frente summary,.aime-papeis summary {cursor:pointer;font-size:.875rem;font-weight:600;}
+.aime-frente details p,.aime-papeis p {font-size:1rem;line-height:1.7;margin-top:16px;}
+.home-estrategica .aime-percurso {background:#0b2734;color:#edf3f4;}
+.aime-percurso .titulo {color:#fff;max-width:850px;}
+.aime-percurso .cabeca {margin-bottom:40px;}
+.aime-trilha {list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;}
+.aime-trilha li {position:relative;padding-top:32px;}
+.aime-trilha li:not(:last-child)::before {content:'';position:absolute;top:7px;left:10px;width:calc(100% + 28px);height:1px;background:#58717a;}
+.aime-marco {position:absolute;top:0;left:0;width:15px;height:15px;border:3px solid #0b2734;border-radius:50%;background:var(--champagne);box-shadow:0 0 0 1px var(--champagne);}
+.aime-trilha h3 {color:#fff;font-size:1.5rem;margin-bottom:10px;}
+.aime-trilha p {font-size:1rem;line-height:1.6;color:#c8d5da;min-height:4.8em;}
+.aime-entrega {display:block;font-size:.875rem;color:var(--champagne);font-weight:600;margin-top:18px;}
+.aime-acordo {display:flex;align-items:center;justify-content:space-between;gap:28px;border-top:1px solid #38505c;margin-top:40px;padding-top:28px;}
+.aime-acordo p {font-size:1rem;line-height:1.7;color:#c8d5da;}.aime-acordo strong{color:#fff;}
+.aime-papeis {margin-top:24px;color:#c8d5da;max-width:850px;}
+@media(max-width:1000px){.aime-frentes{grid-template-columns:repeat(2,minmax(0,1fr));}.aime-frente h3{min-height:2.6em;}.aime-acordo{align-items:flex-start;flex-direction:column;}}
+@media(max-width:640px){.aime-frentes{grid-template-columns:1fr;gap:14px;}.aime-frente{padding:22px;}.aime-icone{float:right;width:46px;height:46px;margin:0 0 12px 16px;}.aime-frente h3{font-size:1.3rem;min-height:0;}.aime-resumo{min-height:0;}.aime-frente details{margin-top:18px;clear:both;}.aime-trilha{grid-template-columns:1fr;gap:0;}.aime-trilha li{padding:0 0 30px 32px;}.aime-marco{top:7px;}.aime-trilha li:not(:last-child)::before{left:7px;top:14px;height:100%;width:1px;}.aime-trilha p{min-height:0;}.aime-entrega{margin-top:10px;}.aime-acordo{margin-top:10px;}.aime-acordo .btn{white-space:normal;text-align:center;width:100%;}}
+
+/* Motion stays decorative; content and controls remain accessible. */
+@media(prefers-reduced-motion:no-preference){
+  .aime-frente {transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;}
+  .aime-icone {transition:transform .35s ease,background .35s ease;}
+  .aime-frente:focus-within {border-color:#a0b3bd;}
+  .aime-animar {opacity:0;transform:translateY(22px);}
+  .aime-animar.aime-visivel {opacity:1;transform:translateY(0);transition:opacity .65s ease var(--entrada),transform .65s cubic-bezier(.2,.7,.2,1) var(--entrada),box-shadow .3s ease,border-color .3s ease;}
+  .aime-animar:focus-within {opacity:1;transform:none;}
+  .aime-trilha li.aime-animar::before {transform:scaleX(0);transform-origin:left;transition:transform .8s ease calc(var(--entrada) + .2s);}
+  .aime-trilha li.aime-visivel::before {transform:scaleX(1);}
+  .aime-trilha .aime-marco {transition:box-shadow .6s ease;}
+  .aime-trilha .aime-visivel .aime-marco {box-shadow:0 0 0 1px var(--champagne),0 0 0 6px rgba(215,198,168,.12);}
+  .aime-frente details[open] > p,.aime-papeis[open] > p {animation:aime-detalhe .3s ease both;}
+  @keyframes aime-detalhe {from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .aime-frente:hover {transform:translateY(-5px);box-shadow:0 14px 30px -18px rgba(11,39,52,.4);border-color:#a0b3bd;transition-delay:0s;}
+  .aime-frente:hover .aime-icone {transform:rotate(-5deg) scale(1.06);background:#e1e9ed;}
+}
+@media(max-width:640px) and (prefers-reduced-motion:no-preference){
+  .aime-trilha li.aime-animar::before {transform:scaleY(0);transform-origin:top;}
+  .aime-trilha li.aime-visivel::before {transform:scaleY(1);}
+}
+
+/* Both faces size the grid so the full back fits at any text size. */
+.aime-frente.aime-flip {padding:0;border:0;background:transparent;perspective:1200px;}
+.aime-flip-interno {display:grid;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.7,.2,1);}
+.aime-flip.virado .aime-flip-interno {transform:rotateY(180deg);}
+.aime-face {grid-area:1/1;min-width:0;padding:26px 22px;border:1px solid var(--linha);border-radius:var(--radius-card);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;background:var(--branco);}
+.aime-face-verso {transform:rotateY(180deg);background:#0b2734;color:#edf3f4;border-color:#0b2734;}
+.aime-face-verso h3 {color:#fff;min-height:0;margin-bottom:20px;}
+.aime-face-verso p {font-size:1rem;line-height:1.65;margin-bottom:24px;}
+.aime-virar {display:block;width:100%;margin-top:auto;padding:16px 0 0;border:0;border-top:1px solid var(--linha);background:transparent;color:inherit;font:inherit;font-size:.875rem;font-weight:600;text-align:left;cursor:pointer;}
+.aime-face-frente .aime-resumo {margin-bottom:24px;}
+.aime-face-verso .aime-virar {border-color:#49616c;color:var(--champagne);}
+@media(max-width:640px){.aime-face{padding:22px;}.aime-face-frente .aime-icone{float:none;align-self:flex-end;margin-bottom:-46px;}.aime-face-frente .aime-area{padding-right:60px;}.aime-face-frente h3{padding-right:38px;}.aime-face-frente .aime-resumo{margin-top:12px;}}
+@media(prefers-reduced-motion:reduce){.aime-flip-interno{transition:none;}}
+.aime-frentes {align-items:stretch;}
+.aime-flip-interno {height:100%;}
+
+.home-estrategica .aime-razao {font-size:.875rem;line-height:1.6;color:var(--texto-suave);margin:16px 0 0;}

@@ -66,7 +66,7 @@ document.querySelectorAll('[data-agenda]').forEach((link) => {
     nome: (v) => v.trim().length >= 2 || 'Informe seu nome.',
     email: (v) => emailValido(v.trim()) || 'Informe um e-mail válido, como nome@empresa.com.br.',
     empresa: (v) => v.trim().length >= 2 || 'Informe o nome da empresa.',
-    processo: (v) => v.trim().length >= 10 || 'Conte em poucas palavras o que limita a sua operação.',
+    processo: (v) => v.trim().length >= 10 || (document.body.classList.contains('home-estrategica') ? 'Conte em poucas palavras que problema sua solução resolve.' : 'Conte em poucas palavras o que limita a sua operação.'),
   };
 
   const marcarErro = (campo, mensagem) => {
@@ -122,6 +122,7 @@ document.querySelectorAll('[data-agenda]').forEach((link) => {
     // definem o assunto e o layout do e-mail que chega para a AIME Tech.
     const dados = Object.fromEntries(new FormData(form));
     delete dados._honey;
+    dados.empresa = dados.empresa?.trim() || 'Ainda não tenho empresa';
     dados._subject = `Contato pelo site: ${dados.empresa}`;
     dados._template = 'table';
     form.setAttribute('aria-busy', 'true');
@@ -148,6 +149,9 @@ document.querySelectorAll('[data-agenda]').forEach((link) => {
     } catch (erro) {
       fieldset.disabled = false;
       mostrarStatus('erro', 'Não conseguimos enviar agora. Tente de novo em instantes ou <a href="https://wa.me/5571982182078?text=Ol%C3%A1!%20Quero%20falar%20com%20um%20especialista%20da%20AIME%20Tech." target="_blank" rel="noopener">fale pelo WhatsApp</a>.');
+      const alternativa = status.querySelector('a');
+      const contatoWhatsApp = document.querySelector('#contato a[href*="wa.me"]');
+      if (alternativa && contatoWhatsApp) alternativa.href = contatoWhatsApp.href;
     } finally {
       form.removeAttribute('aria-busy');
       botao.textContent = textoBotao;
