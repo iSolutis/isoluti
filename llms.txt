@@ -1,12 +1,28 @@
 # AIME Tech
 
-> A AIME Tech transforma empresas que não são de tecnologia em empresas tecnológicas. Entrega sistemas sob medida, automações, integrações, IA aplicada e consultoria, com preço fechado, prazo de 2 a 14 semanas e revisão de segurança em 100% das entregas.
+> A AIME Tech atua em duas frentes. Na estratégia de produto e comercialização, ajuda empresas a transformar uma solução de tecnologia (um sistema interno ou um protótipo com IA) em um produto rentável: avalia a demanda, revisa a arquitetura e a segurança, estrutura oferta, preço e canais de venda e acompanha a formalização do negócio. Nas soluções operacionais, entrega sistemas sob medida, automações, integrações e IA aplicada, com preço fechado, prazo de 2 a 14 semanas e revisão de segurança em 100% das entregas.
 
 - Site: https://www.aimetech.com.br/
 - Contato comercial: WhatsApp +55 71 98218-2078
 - Atendimento: todo o Brasil, em português
 
-## Como trabalhamos
+## Estratégia de produto e comercialização
+
+[Página inicial](https://www.aimetech.com.br/): para empresas que criaram uma solução e querem saber se ela pode virar um negócio.
+
+Quatro frentes:
+- Mercado: valida o problema com potenciais compradores e a disposição de pagar.
+- Tecnologia: revisa arquitetura, segurança, integrações e o que falta para atender outros clientes.
+- Receita: define oferta, forma de cobrança, preço, custos e canais de venda para estimar margem e viabilidade.
+- Empresa: acompanha a organização entre sócios, contratos e formalização, articulada com os profissionais jurídicos e contábeis responsáveis.
+
+Como atuamos: entender (diagnóstico da oportunidade), validar (avançar, ajustar ou parar), estruturar (plano para testar no mercado) e acompanhar (primeiras vendas e próximos passos). Começa com um projeto de avaliação e estruturação; o acompanhamento continua conforme a necessidade. Nesse projeto, o desenvolvimento fica com a equipe da empresa ou com o parceiro escolhido por ela.
+
+## Soluções operacionais
+
+[Soluções operacionais](https://www.aimetech.com.br/solucoes-operacionais/): sistemas sob medida, automações e integrações para empresas cuja operação ainda depende de planilha, WhatsApp ou sistemas que não conversam.
+
+### Como trabalhamos
 
 1. Diagnóstico: identificamos o ponto crítico da operação e definimos escopo, prazo e valor fechados.
 2. Estratégia: escopo, prazo e preço aprovados antes de construir.
@@ -16,7 +32,7 @@
 - Valor fechado por projeto, sem cobrança por hora.
 - Manutenção mensal obrigatória, cobrindo hospedagem, monitoramento, correções e segurança.
 
-## Soluções
+### Exemplos
 
 - [CRM sob medida](https://www.aimetech.com.br/solucoes/crm-sob-medida.html): funil de vendas com histórico de cada cliente e lembrete de retorno, para quem vende pela planilha e pelo WhatsApp.
 - [Sistema de ordens de serviço](https://www.aimetech.com.br/solucoes/sistema-ordens-de-servico.html): a OS no celular do técnico, com fotos, assinatura e status à vista.
